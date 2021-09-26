@@ -188,3 +188,20 @@ suspend fun downloadMemberInfos(groupName: String){
 //    return membersFromStorage
 }
 ```
+
+### Mock
+
+```kotlin
+// Mock For Development
+val mockMembers = arrayOf<Member>(
+    Member(name = "renka", name_ja = "renka", birthday = "2004/02/02"),
+    Member(name = "manatsu", name_ja = "renka", birthday = "1993/08/20"),
+    Member(name = "ayame", name_ja = "renka", birthday = "2004/06/08"),
+    Member(name = "ayane", name_ja = "renka", birthday = "1999/03/05"),
+    Member(name = "hinako", name_ja = "renka", birthday = "1996/07/17"),
+    Member(name = "mio", name_ja = "renka", birthday = "2002/08/14"),
+    Member(name = "nao", name_ja = "renka", birthday = "1999/02/03"),
+    Member(name = "mayu", name_ja = "renka", birthday = "1999/01/12"),
+    Member(name = "sakura", name_ja = "renka", birthday = "1999/10/03"),
+)
+```
