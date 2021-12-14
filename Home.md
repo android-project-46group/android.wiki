@@ -9,35 +9,3 @@
 5. Android の wifi を復活させる
 6. adb pair .... で再度 PC とコネクトする
 
-
-
-## launchNewActivity の記述
-Google のサンプルでは、呼び出し側ではなく、呼び出され側に記述するんだ。。。
-
-```kotlin
-import androidx.compose.samples.crane.calendar.launchCalendarActivity
-import androidx.compose.samples.crane.details.launchDetailsActivity
-...
-
-@AndroidEntryPoint
-class MainActivity : ComponentActivity() {
-
-    override fun onCreate(savedInstanceState: Bundle?) {
-        super.onCreate(savedInstanceState)
-
-        WindowCompat.setDecorFitsSystemWindows(window, false)
-
-        setContent {
-            ProvideWindowInsets {
-                CraneTheme {
-                    MainScreen(
-                        onExploreItemClicked = { launchDetailsActivity(context = this, item = it) },
-                        onDateSelectionClicked = { launchCalendarActivity(this) }
-                    )
-                }
-            }
-        }
-    }
-}
-```
-
